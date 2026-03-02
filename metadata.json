@@ -1,0 +1,5 @@
+{
+  "name": "GymLog",
+  "description": "A structured, offline-first workout logger designed for speed and efficiency.",
+  "requestFramePermissions": []
+}
